@@ -1,0 +1,50 @@
+20251214	10:26:54	08859f11-188e-47a0-bf22-966703fab7e6	Error: not allowed
+20251215	01:07:52	9f6f9a2f-ab48-4b31-b6b2-34bbd59273db	Error: ENOENT: no such file or directory, stat 'C:\Users\PC\Desktop\Node-js\morePractise\nodemon\routes\view\index.html'
+20251216	05:21:59	899bd71f-9acc-412c-89cc-4060b53e1323	TypeError: Cannot read properties of undefined (reading 'firstName')
+20251216	05:22:57	c0ac0485-a2ef-4c00-8c29-58e07f4dec9e	TypeError: Cannot read properties of undefined (reading 'firstName')
+20251216	05:23:04	4fd4ba38-18f1-401a-8057-879783e5c0d8	TypeError: Cannot read properties of undefined (reading 'firstName')
+20251216	05:24:51	5ea5adf6-b292-48e6-9f06-f78f78eb3331	TypeError: Cannot read properties of undefined (reading 'firstName')
+20251216	05:25:52	9224680c-86a7-4eda-9316-d0ffdec085b5	TypeError: Cannot read properties of undefined (reading 'firstName')
+20251216	05:30:01	740163b1-cd3a-4216-9917-d32f5dbf6cfb	TypeError: Cannot read properties of undefined (reading 'firstname')
+20251220	12:27:19	abc310ff-988a-459a-bd32-e44ed370ba7f	SyntaxError: Expected double-quoted property name in JSON at position 50 (line 1 column 51)
+20251220	12:29:28	70c2b419-7945-4a0f-8dbe-72c5cfd81b64	SyntaxError: Unexpected end of JSON input
+20251220	12:30:16	2e003e01-3cb6-4946-addc-6bd52e35b515	SyntaxError: Unexpected end of JSON input
+20251220	12:30:29	7a8f0186-e870-4518-bfd0-d59d723da346	SyntaxError: Unexpected end of JSON input
+20251220	12:33:37	797c357b-411f-4765-9fa2-079a08e22b7a	SyntaxError: Unexpected end of JSON input
+20251220	12:33:40	cb71786a-df4a-40d6-b7f5-74a6d4556a1f	SyntaxError: Unexpected end of JSON input
+20251220	12:47:15	ecc8086b-d6a0-4e31-9085-946c66481ea2	SyntaxError: Unexpected end of JSON input
+20251220	12:47:38	5c0bf09a-4f75-4333-8872-97247e5e71db	SyntaxError: Unexpected end of JSON input
+20251220	12:50:34	0deea7d8-47f3-4aec-8c36-aef2f762f3ec	SyntaxError: Unexpected end of JSON input
+20251220	12:54:17	31497455-4965-4097-8b4e-f6614aa9b6ee	SyntaxError: Unexpected end of JSON input
+20251220	12:54:19	f3acd25c-c021-41ea-b97f-65f17c8328db	SyntaxError: Unexpected end of JSON input
+20251220	12:54:24	49ef2cad-4b26-4083-8568-efdcb1a420b9	SyntaxError: Unexpected end of JSON input
+20251223	05:18:35	ba7878df-816c-448c-9c5c-35d41c050cbf	Error: "expiersIn" is not allowed in "options"
+20251223	05:19:42	bf2d6611-fbdd-4056-91d5-218f897403bf	Error: "expiersIn" is not allowed in "options"
+20251223	05:22:24	749e4c13-069f-4517-b9d6-37e5769b0e18	Error: "expiersIn" is not allowed in "options"
+20251223	05:26:21	088c3891-d144-4de0-8861-3ee91cc1d326	Error: "expiersIn" is not allowed in "options"
+20251223	05:28:12	60d04851-1471-4ed8-9b39-5b43ed1c5ee6	TypeError: fspromises.writefile is not a function
+20251223	05:29:06	0d42ccfa-aa63-437a-b744-4fd165b31410	TypeError: fspromises.writefile is not a function
+20251223	05:32:29	368629f7-98a3-46a1-ad0c-c883aa9485fe	TypeError: res.sendstatus is not a function
+20251223	05:37:04	fec57677-d074-432a-84ad-075b29c8d4bd	TypeError: res.sendstatus is not a function
+20251223	05:48:47	aa64c43a-f254-47dc-8a12-d1df782a8dde	TypeError: authHeader.splict is not a function
+20251223	05:49:53	c43d8494-ee6c-443c-b470-bd2aef908785	TypeError: res.sendstatus is not a function
+20251229	08:48:00	848c8df0-a97f-4dc8-819e-c319855fb461	SyntaxError: Unexpected token 'e', "eyJhbGciOi"... is not valid JSON
+20251229	09:13:09	cbc44753-81a5-4de7-837b-6efe61888606	TypeError: Cannot read properties of undefined (reading 'firstname')
+20251229	09:20:36	e7014e9d-e41f-4079-9857-033df5a8571e	TypeError: Cannot read properties of undefined (reading 'firstname')
+20260103	08:50:36	0c88a5c7-1c4d-40da-bb2e-dbfaaa44ee58	MongoServerSelectionError: 64380000:error:0A000438:SSL routines:ssl3_read_bytes:tlsv1 alert internal error:c:\ws\deps\openssl\openssl\ssl\record\rec_layer_s3.c:1605:SSL alert number 80
+
+20260103	08:51:23	ea69922e-f762-4cc4-b376-760e0fb4e8e8	MongoServerSelectionError: 64380000:error:0A000438:SSL routines:ssl3_read_bytes:tlsv1 alert internal error:c:\ws\deps\openssl\openssl\ssl\record\rec_layer_s3.c:1605:SSL alert number 80
+
+20260103	08:53:33	68b99406-aba6-4335-95d7-d2713d6ddd0c	MongoServerSelectionError: 64380000:error:0A000438:SSL routines:ssl3_read_bytes:tlsv1 alert internal error:c:\ws\deps\openssl\openssl\ssl\record\rec_layer_s3.c:1605:SSL alert number 80
+
+20260104	05:09:06	c8974e79-45c1-4fcf-b323-dc3c9add54d0	TypeError: Cannot read properties of undefined (reading 'username')
+20260105	12:36:24	d27d2b41-bb0d-4e3f-ad80-8f6cc84098b0	TypeError: res.clearCookies is not a function
+20260105	12:37:37	ef81fbaa-2a88-4009-bd34-b735b099c8ea	TypeError: res.clearCookies is not a function
+20260105	12:38:14	f86f1d4f-667b-487a-9b49-9ce6cdea9cb6	TypeError: res.clearCookies is not a function
+20260105	12:39:44	592d41b3-68b3-4932-8876-b86d5412a756	TypeError: res.clearCookies is not a function
+20260105	12:40:08	d5e07312-b113-491c-8f24-757972f49af9	TypeError: res.clearCookies is not a function
+20260105	02:16:47	8f3d8c29-ffd2-4488-960d-fce7ec433b9f	TypeError: Cannot read properties of undefined (reading 'username')
+20260105	03:42:56	7ed0971c-7525-47b1-a5b7-7440886d0f95	TypeError: Cannot read properties of undefined (reading 'userName')
+20260105	03:48:07	b2022092-95f4-401f-a529-1b07128acfdb	TypeError: Cannot read properties of undefined (reading 'roles')
+20260105	02:10:54	42a3f07d-5f70-43d1-8426-99a809365958	CastError: Cast to ObjectId failed for value "id" (type string) at path "_id" for model "Employees"
+20260105	02:11:29	1fe71a73-81d1-42e0-ae0c-f4e19a54cd53	CastError: Cast to ObjectId failed for value "id" (type string) at path "_id" for model "Employees"
